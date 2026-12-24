@@ -195,4 +195,4 @@ Before committing new articles, run these quick checks from the repo root:
 
 ## Amazon Bounty (Kindle Unlimited)
 
-Every article includes a Kindle Unlimited bounty box before the Final Verdict linking to `https://www.amazon.com/kindleunlimited?tag=01zheming20-20` (rel="nofollow sponsored noopener"). This is in addition to the 4 product CTA buttons. If the owner provides an official Bounty Program link from Associates Central, replace this URL with that exact link.
+Every article includes a Kindle Unlimited bounty box before the Final Verdict linking to `https://www.amazon.com/gp/kindle/ku/gift_landing?tag=01zheming20-20` (rel="nofollow sponsored noopener"). This is in addition to the 4 product CTA buttons. If the owner provides an official Bounty Program link from Associates Central, replace this URL with that exact link.
