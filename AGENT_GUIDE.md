@@ -192,3 +192,7 @@ Before committing new articles, run these quick checks from the repo root:
    ```bash
    python3 -c 'import xml.etree.ElementTree as ET; r=ET.parse("sitemap.xml").getroot(); ns={"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}; print(len(r.findall("s:url",ns)), "sitemap URLs valid")'
    ```
+
+## Amazon Bounty (Kindle Unlimited)
+
+Every article includes a Kindle Unlimited bounty box before the Final Verdict linking to `https://www.amazon.com/kindleunlimited?tag=01zheming20-20` (rel="nofollow sponsored noopener"). This is in addition to the 4 product CTA buttons. If the owner provides an official Bounty Program link from Associates Central, replace this URL with that exact link.
