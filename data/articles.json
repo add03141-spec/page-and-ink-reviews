@@ -1,0 +1,112 @@
+[
+  {
+    "id": "e-readers-reading-2026",
+    "title": "Best E-Ink E-Readers for Distraction-Free Book Reading",
+    "category": "E-Readers & E-Notes",
+    "summary": "Compare four leading e-ink e-readers from Amazon, Kobo, and PocketBook, with honest notes on screen size, warm light, waterproofing, and bookstore ecosystems.",
+    "url": "posts/best-e-readers-reading-2026.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "ereader",
+    "featured": true
+  },
+  {
+    "id": "color-e-readers-comics-manga",
+    "title": "Best Color E-Ink E-Readers for Graphic Novels, Comics & Manga",
+    "category": "E-Readers & E-Notes",
+    "summary": "Compare four color e-ink readers from Kobo, BOOX, and Bigme for graphic novels, comics, and manga, with honest notes on muted color and screen size.",
+    "url": "posts/best-color-e-readers-comics-manga.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "colorereader",
+    "featured": false
+  },
+  {
+    "id": "e-ink-tablets-note-taking",
+    "title": "Best E-Ink Writing Tablets & Digital Notebooks for Work and Study",
+    "category": "E-Readers & E-Notes",
+    "summary": "Compare four e-ink writing tablets from reMarkable, Amazon, and BOOX for work and study, with honest notes on stylus feel, subscriptions, and file sync.",
+    "url": "posts/best-e-ink-tablets-note-taking.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "enote",
+    "featured": true
+  },
+  {
+    "id": "waterproof-e-readers-pool-beach",
+    "title": "Best Waterproof E-Readers for Bath, Poolside & Beach Reading",
+    "category": "E-Readers & E-Notes",
+    "summary": "Compare four waterproof e-readers from Kindle, Kobo, and PocketBook for bath, pool, and beach reading, with honest notes on IPX8 limits and sunlight readability.",
+    "url": "posts/best-waterproof-e-readers-pool-beach.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "waterproof",
+    "featured": false
+  },
+  {
+    "id": "compact-pocket-e-readers-travel",
+    "title": "Best Compact Lightweight E-Readers for Commuting & Travel",
+    "category": "E-Readers & E-Notes",
+    "summary": "Compare four compact lightweight e-readers from Kobo, PocketBook, BOOX, and Bigme for commuting and travel, with honest notes on size, battery, and ecosystems.",
+    "url": "posts/best-compact-pocket-e-readers-travel.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "pocket",
+    "featured": false
+  },
+  {
+    "id": "rechargeable-clip-on-book-lights",
+    "title": "Best Warm-Light Rechargeable Clip-On Book Lights for Night Reading",
+    "category": "Reading Accessories",
+    "summary": "Compare rechargeable clip-on book lights with warm color temperatures, flexible goosenecks, and gentle low settings for reading in bed without lighting up the whole room.",
+    "url": "posts/best-rechargeable-clip-on-book-lights.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "booklight",
+    "featured": true
+  },
+  {
+    "id": "remote-control-page-turners-kindle",
+    "title": "Best RF Remote Control Page Turners & Tablet Stands for Reading in Bed",
+    "category": "Reading Accessories",
+    "summary": "Compare RF remote page turners that clip to your e-reader for hands-free reading in bed, plus the stands and holders that pair with them for cozy, arms-free sessions.",
+    "url": "posts/best-remote-control-page-turners-kindle.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "pageturner",
+    "featured": false
+  },
+  {
+    "id": "glare-free-matte-screen-protectors",
+    "title": "Best Paper-Like Matte Screen Protectors for E-Readers & Tablets",
+    "category": "Reading Accessories",
+    "summary": "Compare matte, paper-like screen protectors that cut glare and add writing friction on e-readers and tablets, with honest notes on clarity and model-specific fit.",
+    "url": "posts/best-glare-free-matte-screen-protectors.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "protector",
+    "featured": false
+  },
+  {
+    "id": "ergonomic-reading-pillows-bed",
+    "title": "Best Ergonomic Backrest Reading Pillows with Arm Support for Bed",
+    "category": "Reading Accessories",
+    "summary": "Compare backrest reading pillows with arm support for sitting up in bed with a book, tablet, or e-reader, focusing on firmness, size, and washable covers.",
+    "url": "posts/best-ergonomic-reading-pillows-bed.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "pillow",
+    "featured": false
+  },
+  {
+    "id": "protective-sleeves-cases-ereaders",
+    "title": "Best Slim Magnetic Auto-Wake Cases & Padded Sleeves for E-Readers",
+    "category": "Reading Accessories",
+    "summary": "Compare slim magnetic auto-wake cases and padded sleeves that protect e-readers in bags and on nightstands, with honest notes on model-specific fit and bulk.",
+    "url": "posts/best-protective-sleeves-cases-ereaders.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "case",
+    "featured": false
+  }
+]
