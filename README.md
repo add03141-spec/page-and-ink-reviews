@@ -1,6 +1,6 @@
 # Page & Ink — Static Amazon Affiliate Review Site
 
-A fast, zero-build, pure HTML5/CSS3/Vanilla JavaScript editorial buying-guide website designed for **US Amazon Associates** review readiness in two niches: **Home E-Readers & E-Notes** and **Healthy Kitchen Gear**.
+A fast, zero-build, pure HTML5/CSS3/Vanilla JavaScript editorial buying-guide website designed for **US Amazon Associates** review readiness in two niches: **Home E-Readers & E-Notes** and **Reading Accessories**.
 
 Live site: https://add03141-spec.github.io/page-and-ink-reviews/
 
