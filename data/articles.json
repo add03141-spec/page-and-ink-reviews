@@ -108,5 +108,49 @@
     "readTime": "6 min read",
     "icon": "case",
     "featured": false
+  },
+  {
+    "id": "best-adjustable-tablet-floor-stands-bed",
+    "title": "Best Weighted-Base Gooseneck Tablet Floor Stands for Reading in Bed",
+    "category": "Reading Accessories",
+    "summary": "Compare weighted-base gooseneck tablet floor stands from Tryone, Lamicall, Viozon, and SAIJI for hands-free reading in bed, focusing on stability, reach, and clamp fit.",
+    "url": "posts/best-adjustable-tablet-floor-stands-bed.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "floorstand",
+    "featured": false
+  },
+  {
+    "id": "best-amber-blue-light-blocking-reading-glasses",
+    "title": "Best Amber Blue-Light Blocking Glasses for Late-Night Reading",
+    "category": "Reading Accessories",
+    "summary": "Compare amber blue-light blocking glasses from Swanwick, TrueDark, TIJN, and Gamma Ray for late-night reading, focusing on tint depth, fit, lens clarity, and comfort in bed.",
+    "url": "posts/best-amber-blue-light-blocking-reading-glasses.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "glasses",
+    "featured": false
+  },
+  {
+    "id": "best-page-tabs-annotations-translucent",
+    "title": "Best Waterproof Translucent Sticky Annotation Tabs for Book Lovers",
+    "category": "Reading Accessories",
+    "summary": "Compare translucent sticky annotation tabs from Mr. Pen, Post-it, Avery, and EOOUT for color-coding book passages, focusing on writing surface, clean removal, and color options.",
+    "url": "posts/best-page-tabs-annotations-translucent.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "pagetabs",
+    "featured": false
+  },
+  {
+    "id": "best-ereader-stylus-pens-replacement",
+    "title": "Best EMR Replacement Stylus Pens with Eraser for E-Ink Tablets",
+    "category": "E-Readers & E-Notes",
+    "summary": "Compare EMR replacement stylus pens from Staedtler, Lamy, Samsung, and BOOX for e-ink tablets, focusing on eraser style, grip comfort, nib feel, and compatibility checks.",
+    "url": "posts/best-ereader-stylus-pens-replacement.html",
+    "date": "2026-12-25",
+    "readTime": "6 min read",
+    "icon": "stylus",
+    "featured": false
   }
 ]
