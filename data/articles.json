@@ -152,5 +152,38 @@
     "readTime": "6 min read",
     "icon": "stylus",
     "featured": false
+  },
+  {
+    "id": "best-ereader-hand-straps-grips-hand-fatigue",
+    "title": "Best E-Reader Hand Straps & Grips for Hand Fatigue and Long Reading Sessions",
+    "category": "Reading Accessories",
+    "summary": "Compare e-reader hand straps and grips from Strapsicle, LoveHandle, PopSockets, and TFY for cramping fingers, one-handed reading, and fewer dropped devices.",
+    "url": "posts/best-ereader-hand-straps-grips-hand-fatigue.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "grip",
+    "featured": false
+  },
+  {
+    "id": "best-lighted-magnifiers-small-print-reading",
+    "title": "Best Lighted Magnifiers for Small Print, Paperbacks & Reading Labels",
+    "category": "Reading Accessories",
+    "summary": "Compare lighted magnifiers from MagniPros, Fancii, Carson, and Brightech for small print, paperbacks, menus, and labels, focusing on magnification, lighting, and distortion.",
+    "url": "posts/best-lighted-magnifiers-small-print-reading.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "magnifier",
+    "featured": false
+  },
+  {
+    "id": "best-adjustable-book-stands-neck-strain",
+    "title": "Best Adjustable Book Stands to Reduce Neck Strain at Your Desk",
+    "category": "Reading Accessories",
+    "summary": "Compare adjustable book stands from Readaeer, Wishacc, AboveTEK, and The Book Seat for neck strain, hands-free reading, cookbooks, and study at a desk or table.",
+    "url": "posts/best-adjustable-book-stands-neck-strain.html",
+    "date": "2026-12-27",
+    "readTime": "6 min read",
+    "icon": "bookstand",
+    "featured": false
   }
 ]

@@ -22,6 +22,9 @@
     glasses: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="36" r="10"/><circle cx="44" cy="36" r="10"/><path d="M30 32a4 4 0 0 1 4 0M10 32l-4-8M54 32l4-8"/></svg>`,
     pagetabs: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 10h28v44H14z"/><path d="M42 16h8v8h-8M42 30h8v8h-8M42 44h8v8h-8"/><path d="M20 20h14M20 28h14"/></svg>`,
     stylus: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M44 8l12 12-28 28-14 4 4-14z"/><path d="M38 14l12 12M14 50l-4 6"/></svg>`,
+    grip: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10h24v44H20z"/><path d="M20 22c8 6 16 6 24 0M20 42c8-6 16-6 24 0"/></svg>`,
+    magnifier: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="28" cy="28" r="16"/><path d="M40 40 L56 56M20 28h16M28 20v16"/></svg>`,
+    bookstand: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14c6-3 12-3 18 0 6-3 12-3 18 0v34c-6-3-12-3-18 0-6-3-12-3-18 0z"/><path d="M32 14v34M18 56h28"/></svg>`,
     default: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 10h24a6 6 0 0 1 6 6v38H22a6 6 0 0 1-6-6V10z"/><path d="M16 48a6 6 0 0 1 6-6h24"/></svg>`,
   };
 
